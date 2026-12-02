@@ -70,7 +70,7 @@ def page(title, eyebrow, primary2, docs):
 '''
 
 ONE = ("One-pager", "1 page", "SAR-one-pager-public-v8-2026-11-24.pdf")
-DECK = ("Introduction deck", "10 slides", "SAR_System_Introduction_v3_2026-10-23.pdf")
+DECK = ("Introduction deck", "11 slides", "SAR_System_Introduction_v4_2026-12-02.pdf")
 
 open("tlv/index.html", "w").write(page(
     "SAR System", "Defense · Aerospace · Complex systems",
